@@ -11,3 +11,8 @@
 https://road-to-friendly.kro.kr/
 
 <br>
+
+
+<p align=center>
+  <a href="https://lime-mall-d34.notion.site/Road-to-friendly-15b4a6a7b6f88081bf4add7330edc226?pvs=4">리팩토링 팀 노션</a>
+</p>
