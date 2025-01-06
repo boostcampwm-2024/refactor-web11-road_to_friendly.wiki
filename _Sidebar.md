@@ -1,0 +1,10 @@
+<h2>팀 빌딩 결과</h2>
+    <ul style="list-style-type: none;">
+        <li> 💬 <a href="https://github.com/boostcampwm-2024/refactor-web11-road_to_friendly/wiki/%ED%8C%80%EC%9D%98-%EC%84%B1%EC%9E%A5-%EB%AA%A9%ED%91%9C">팀 목표</a> </li>
+        <li> 💬 <a href="https://github.com/boostcampwm-2024/refactor-web11-road_to_friendly/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0">그라운드 </a> </li>
+    </ul>
+<h2>리팩토링 계획 </h2>
+    <ul>
+        <li> 🗒️ <a href="https://github.com/boostcampwm-2024/refactor-web11-road_to_friendly/wiki/%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81-%EA%B3%84%ED%9A%8D">1주차 계획</a> </li>
+    </ul>
+
