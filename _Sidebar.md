@@ -9,6 +9,6 @@
     </ul>
 <h2>문서화</h2>
     <ul>
-        <li> ✏️ <a href="">[민수] FE 설계 구조 문제점 분석 및 개선 계획 수립</li>
-        <li> ✏️ <a href="">[민수] React Router 학습</li>
+        <li> ✏️ <a href="https://lime-mall-d34.notion.site/FE-8e779c3e7c0348cda2a06f5030cfa667?pvs=4">[민수] FE 설계 구조 문제점 분석 및 개선 계획 수립</li>
+        <li> ✏️ <a href="https://lime-mall-d34.notion.site/React-Router-f0264a3d700f48baa861e5363a3319f6?pvs=4">[민수] React Router 학습</li>
     </ul>
