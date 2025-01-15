@@ -17,3 +17,7 @@
     <ul>
         <li> ❤️ <a href="https://github.com/boostcampwm-2024/refactor-web11-road_to_friendly/wiki/1%EC%A3%BC%EC%B0%A8-%ED%8C%80-%ED%9A%8C%EA%B3%A0">1주차 팀 회고</li>
     </ul>
+<h2>멘토링 일지</h2>
+    <ul>
+        <li> 🗣️ <a href="">멘토링 전 회의 내용</li>
+    </ul>
