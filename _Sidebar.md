@@ -8,6 +8,10 @@
         <li> 🗒️ <a href="https://github.com/boostcampwm-2024/refactor-web11-road_to_friendly/wiki/%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81-%EA%B3%84%ED%9A%8D">1주차 계획</a> </li>
         <li> 🗒️ <a href="https://github.com/boostcampwm-2024/refactor-web11-road_to_friendly/wiki/2%EC%A3%BC%EC%B0%A8-%EA%B3%84%ED%9A%8D">2주차 계획</a> </li>
     </ul>
+<h2>릴리즈 노트</h2>
+    <ul>
+        <li> 📔 <a href="">2주차 릴리즈 노트</li>
+    </ul>
 <h2>문서화</h2>
     <ul>
         <li> ✏️ <a href="https://lime-mall-d34.notion.site/FE-8e779c3e7c0348cda2a06f5030cfa667?pvs=4">[민수] FE 설계 구조 문제점 분석 및 개선 계획 수립</li>
