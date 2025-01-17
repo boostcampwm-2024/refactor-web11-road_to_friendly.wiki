@@ -10,7 +10,7 @@
     </ul>
 <h2>릴리즈 노트</h2>
     <ul>
-        <li> 📔 <a href="">2주차 릴리즈 노트</li>
+        <li> 📔 <a href="https://github.com/boostcampwm-2024/refactor-web11-road_to_friendly/wiki/2%EC%A3%BC%EC%B0%A8-%EB%A6%B4%EB%A6%AC%EC%A6%88-%EB%85%B8%ED%8A%B8">2주차 릴리즈 노트</li>
     </ul>
 <h2>문서화</h2>
     <ul>
