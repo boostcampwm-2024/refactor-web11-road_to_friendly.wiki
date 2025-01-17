@@ -27,3 +27,7 @@
         <li> 🗣️ <a href="https://github.com/boostcampwm-2024/refactor-web11-road_to_friendly/wiki/%EC%9D%B8%EA%B3%B5%EC%A7%80%EB%8A%A5-%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81-%EB%A9%98%ED%86%A0%EB%A7%81-%EC%A0%84-%ED%9A%8C%EC%9D%98-%EB%82%B4%EC%9A%A9">AI 리팩토링 멘토링 전 회의 내용</li>
         <li> 🗣️ <a href="https://github.com/boostcampwm-2024/refactor-web11-road_to_friendly/wiki/AI-%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81-%EA%B8%B0%ED%9A%8D-%EB%B0%A9%ED%96%A5%EC%84%B1">AI 리팩토링 기획 방향성</li>
     </ul>
+<h2>데일리 스크럼</h2>
+    <ul>
+        <li> 📆 <a href="">데일리 스크럼 모아보기</a> </li>
+    </ul>
